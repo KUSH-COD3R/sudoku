@@ -19,7 +19,9 @@ in the browser with a **unique** solution, so the board is always fair to solve.
 
 ## Play
 
-Open `index.html` in a browser, or serve the folder:
+**[kush-cod3r.github.io/sudoku](https://kush-cod3r.github.io/sudoku/)** — nothing to install.
+
+Or open `index.html` in a browser, or serve the folder:
 
 ```sh
 python3 -m http.server 8080
