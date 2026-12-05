@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b0a">
+<title>Sudoku</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <h1>SUDOKU</h1>
+    <div class="top-controls">
+      <label class="visually-hidden" for="difficulty">Difficulty</label>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+        <option value="expert">Expert</option>
+      </select>
+      <button id="new-game" class="primary">New Game</button>
+    </div>
+  </header>
+
+  <div class="status">
+    <span class="stat"><span class="label">Time</span><span id="timer">00:00</span></span>
+    <span class="stat"><span class="label">Filled</span><span id="left">0/81</span></span>
+    <span class="stat"><span class="label">Best</span><span id="best">—</span></span>
+  </div>
+
+  <div id="board" class="board" role="grid" aria-label="Sudoku board"></div>
+
+  <p id="message" class="message" role="status" aria-live="polite"></p>
+
+  <div id="pad" class="pad" aria-label="Number pad"></div>
+
+  <div class="actions">
+    <button id="notes-toggle" type="button">Notes <kbd>N</kbd></button>
+    <button id="erase" type="button">Erase <kbd>⌫</kbd></button>
+    <button id="hint" type="button">Hint <kbd>H</kbd></button>
+    <button id="undo" type="button">Undo <kbd>U</kbd></button>
+    <button id="check" type="button">Check <kbd>C</kbd></button>
+  </div>
+</main>
+<script src="engine.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "sudoku",
+  "version": "1.0.0",
+  "description": "A dependency-free Sudoku game: unique-solution puzzles, notes, hints and a saved game, in one static page.",
+  "private": true,
+  "scripts": {
+    "test": "node test/engine.test.js && node test/ui.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
